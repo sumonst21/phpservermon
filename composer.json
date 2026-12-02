@@ -13,11 +13,11 @@
 		"symfony/config": "~3.4",
 		"symfony/dependency-injection": "~3.4",
 		"symfony/event-dispatcher": "~3.4",
-		"symfony/http-foundation": ">=3.4.35 ~3.4",
+		"symfony/http-foundation": "^8.2.0",
 		"symfony/filesystem": "~3.4",
 		"php-pushover/php-pushover": "dev-master",
 		"paragonie/random_compat": "^2.0",
-		"twig/twig": "~1.35",
+		"twig/twig": "~3.31",
 		"jaxl/jaxl": "^3.1",
 		"viharm/psm-ldap-auth": "^1.1"
 	},
